@@ -8,10 +8,13 @@ for l in "good first issue" "help wanted" "documentation" "accessibility" "enhan
   gh label delete "$l" -R $R --yes 2>/dev/null || true
 done
 
+# Rename the old label in place so any issues using it keep it
+gh label edit "mod suggestion" -R $R --name "suggestion" 2>/dev/null || true
+
 # Type
 gh label create "bug"            -R $R --force -c d73a4a -d "Something isn't working"
 gh label create "crash"          -R $R --force -c b60205 -d "Game crashes or won't launch"
-gh label create "mod suggestion" -R $R --force -c a2eeef -d "Suggest adding or removing a mod"
+gh label create "suggestion"     -R $R --force -c a2eeef -d "Suggest a mod, feature, or other change"
 gh label create "question"       -R $R --force -c d876e3 -d "Further information is requested"
 
 # Status

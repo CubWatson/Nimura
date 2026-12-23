@@ -14,7 +14,7 @@ This repo exists only as an **issue tracker** for the pack. The pack itself, its
 2. Open a [new issue](https://github.com/CubWatson/Nimura/issues/new/choose) and pick **Bug report**.
 3. Upload your `logs/latest.log` or crash report to [mclo.gs](https://mclo.gs) and include the link.
 
-Got an idea for a mod? Use the **Mod suggestion** template. Nimura only uses mods hosted on Modrinth.
+Got an idea for a mod, a feature, or another change? Use the **Suggestion** template. Nimura only uses mods hosted on Modrinth.
 
 ## License
 

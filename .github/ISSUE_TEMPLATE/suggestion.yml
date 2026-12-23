@@ -1,0 +1,47 @@
+name: Suggestion
+description: Suggest a mod, a feature, or any other change to Nimura.
+title: "[Suggestion] "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Nimura is a personal collection of mods I enjoy, so not every suggestion will make it in, but I read them all!
+  - type: dropdown
+    id: type
+    attributes:
+      label: What kind of suggestion is this?
+      options:
+        - Add a mod
+        - Remove a mod
+        - Feature or change to the pack
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What's your suggestion?
+      description: Describe the mod, feature, or change you'd like to see.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why?
+      description: What would it improve, and how does it fit the pack?
+    validations:
+      required: true
+  - type: input
+    id: mod-link
+    attributes:
+      label: Modrinth link
+      description: For mod suggestions only. Nimura only uses mods hosted on Modrinth, so check that it supports the pack's Minecraft version and loader.
+      placeholder: https://modrinth.com/mod/...
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and this hasn't been suggested yet.
+          required: true
